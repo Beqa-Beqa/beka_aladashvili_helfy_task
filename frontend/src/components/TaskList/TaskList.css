@@ -1,0 +1,54 @@
+.carousel {
+    --visible: 2;
+    padding: 10px;
+    overflow-x: hidden;
+    display: flex;
+}
+
+.group {
+    display: flex;
+    gap: 1em;
+    padding-right: 1em;
+}
+
+.carousel-item {
+    flex-shrink: 0;
+    max-width: calc(100vw / var(--visible) - 2em);
+    width: 100%;
+}
+
+.control-buttons {
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+    margin-top: 2em;
+}
+
+.text-faded {
+    color: rgb(124, 124, 124);
+    display: inline-block;
+    margin: 0 auto;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-left: 1rem   ;
+}
+
+.filter-buttons label span {
+    margin-right: .4rem;
+}
+
+.filter-buttons * {
+    width: fit-content;
+}
+
+@media (min-width: 572px) {
+    .carousel { --visible: 4; }
+}
+
+@media (min-width: 1251px) {
+    .carousel { --visible: 6; }
+}
